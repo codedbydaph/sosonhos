@@ -1,0 +1,5 @@
+Colocamos as Medias Querrys nos breakpoint de 768px e 1024px , dentro delas foi adicionado na nav bar um estilo de colunas para telas menores de 768px, e row para telas maiores ou menores que 1024px diminuindo apenas o espaçamento entre os intens. Para melhorar acessebilidade alteramoso tamannho da fonte do site. Ainda na Home trocamos  a primeira parte colocando em colunas os botoes e a foto para telas menores que 768px.
+
+Ademais conferimos se todos as imagens colocadas realmente estavam com o atributo alt, em todos os arquivos html. Conferimos a Navegação pelo TAB e está funcionando!
+
+O que funcionou muito bem foi na aba sobre que ficou totalmente responsíva e o que ainda deve ser melhorado é a diminuição da tabela na aba produtos que ainda não diminui.

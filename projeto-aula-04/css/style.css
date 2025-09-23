@@ -430,3 +430,78 @@ blockquote{
     border-left: 5px solid var(--cor-base);
     padding-left: 8px;
 }
+
+@media (max-width: 1024px) {
+  
+  html, body { font-size: 15px; }
+
+    z.tabelao { 
+    max-width: 90%; 
+    margin-inline: auto; 
+  }
+  .nav ul { gap: 16px; }
+
+  .h-all { 
+    display: grid; 
+    grid-template-columns: 1fr 1fr; 
+    gap: 24px; 
+  }
+
+  .tabela th, .tabela td { 
+    padding: 10px 12px; 
+    font-size: 0.95rem; 
+  }
+
+  .botoes button, #btn-home { 
+    padding: 10px 14px; 
+  }
+}
+
+@media (max-width: 768px) {
+  html, body { font-size: 14px; }
+
+  section.home {
+    width: 100%;
+    padding: 40px 0;
+    background-image: 
+        linear-gradient(#5036037f, #5036037f),
+        url("../images/home/sonhos-juntos.png") center/cover no-repeat; 
+  }
+  .container, .h-all{
+    max-width: 100%;
+    margin: auto;
+    padding: 0 20px;
+    }
+
+  .nav ul {
+    flex-direction: column; 
+    gap: 12px;
+    text-align: center;
+  }
+  .nav ul li a { padding: 12px 16px; }
+  .h-all { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 20px; 
+  }
+  .esquerda, .direita { width: 100%; }
+  .s-all { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 20px; 
+  }
+  .coluna-esquerda, .coluna-direita { width: 100%; }
+  img, .s-img2 { 
+    max-width: 100%; 
+    height: auto; 
+  }
+  .botoes { 
+    display: grid; 
+    grid-template-columns: 1fr; 
+    gap: 10px; 
+  }
+  .botoes button, #btn-home { width: 100%; }
+  .tabelao { overflow-x: auto; }
+  .tabela { min-width: 560px; }
+  section, .divzona, .desde { padding: 12px; }
+}
